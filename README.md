@@ -206,7 +206,7 @@ Right now, I'm strengthening the fundamentals that matter for backend work: **Py
 <a href="https://github.com/GabrielJalmeida">
   <img
     src="docs/assets/absoluta-badge.png"
-    alt="Absoluta — linguagem experimental de programação"
+    alt="Absoluta — experimental programming language"
     width="180"
   >
 </a>
@@ -230,7 +230,7 @@ I'm open to **software development internship opportunities**, especially those 
 <div align="center">
   <img
     src="docs/assets/code-quest.png"
-    alt="Code Quest — uma aventura de programação em pixel art"
+    alt="Code Quest — a pixel art programming adventure"
     width="680"
   >
 </div>
